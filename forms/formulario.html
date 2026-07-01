@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Cadastro do bolão da copa</h1>
+
+    <form>
+
+        <label for="nome">Nome:
+            <!-- input nome -->
+        </label>
+        <input type="text" name="nome" id="nome" placeholder="Digite seu nome..." required>
+
+        <label for="email">Email:
+            <!-- input email -->
+        </label>
+        <input type="email" id="email" placeholder="Digite seu email..." >
+
+        <label for="password">Senha:
+            <!-- input senha -->
+        </label>
+        <input type="password" name="password" id="password" placeholder="Digite sua senha..." >
+
+        <label for="data-nascimento">Data de Nascimento:
+            <!-- input data de nascimento  -->
+        </label>
+        <input type="date" name="data-nascimento" id="data-nascimento" >
+
+        <!-- select -->
+        <label for="cidade">Cidade:
+            <!-- input cidade -->
+        </label>
+        <select name="cidade" id="cidade" >
+        <option>Londrina</option>
+        <option>Maringa</option>
+        <option>Apucarana</option>
+
+        </select>
+        
+        <!-- input radio -->
+        <label for="curso">Já participou do bolão ?
+
+        </label>
+        <input type="radio" name="bolao">
+        Sim:
+        <input type="radio" name="bolao">
+        Não:
+
+        <label for="genero" >Gênero
+            <input type="radio" name="genero">
+            Masculino:
+            <input type="radio" name="genero">
+            Feminino:
+            <input type="radio" name="genero">
+            Outro:
+        </label>
+
+
+
+        <!-- input checkbox -->
+        <label >
+            <input type="checkbox" name="termos" id="termos" required>
+            Aceito os termos:
+        </label>
+        <!-- input textarea -->
+        <label>Observação: 
+            <textarea rows="4" placeholder="Deixe sua observação..."> 
+            </textarea>
+        </label>
+
+        <button type="submit">Cadastrar:
+            <!-- botao -->
+        </button>
+
+
+    </form>
+
+</body>
+
+</html>
